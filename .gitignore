@@ -1,0 +1,21 @@
+# .NET / Visual Studio
+**/bin/
+**/obj/
+*.user
+*.suo
+*.vs/
+*.dll
+*.pdb
+*.exe
+*.ide
+*.vscode/
+
+# Flutter / Dart
+**/build/
+**/.dart_tool/
+**/.packages
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.pub-cache/
+**/.idea/
+*.iml
